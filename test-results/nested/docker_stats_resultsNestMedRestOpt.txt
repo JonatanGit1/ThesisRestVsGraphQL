@@ -1,0 +1,391 @@
+[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.05%     58.41MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.05%     58.41MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     58.41MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   33.88%    60.08MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   33.88%    60.08MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   33.88%    60.08MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   33.88%    60.08MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   37.77%    34.88MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   37.77%    34.88MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   37.77%    34.88MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   37.77%    34.88MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   46.59%    40.45MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   46.59%    40.45MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   46.59%    40.45MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   46.59%    40.45MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   39.01%    44.25MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   39.01%    44.25MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   39.01%    44.25MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   39.01%    44.25MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   36.86%    40.42MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   36.86%    40.42MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   36.86%    40.42MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   36.86%    40.42MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   31.55%    40.94MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   31.55%    40.94MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   31.55%    40.94MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   31.55%    40.94MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   30.03%    43.62MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   30.03%    43.62MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   30.03%    43.62MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   30.03%    43.62MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   29.09%    51.79MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   29.09%    51.79MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   29.09%    51.79MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   29.09%    51.79MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   29.62%    55.42MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   29.62%    55.42MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   29.62%    55.42MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   29.62%    55.42MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   33.16%    56.82MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   33.16%    56.82MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   33.16%    56.82MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   33.16%    56.82MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   31.56%    56.13MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   31.56%    56.13MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   31.56%    56.13MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   31.56%    56.13MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   30.12%    56.05MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   30.12%    56.05MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   30.12%    56.05MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   30.12%    56.05MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   27.76%    56.59MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   27.76%    56.59MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   27.76%    56.59MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   27.76%    56.59MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   29.26%    57.14MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   29.26%    57.14MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   29.26%    57.14MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   29.26%    57.14MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   27.22%    56.96MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   27.22%    56.96MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   27.22%    56.96MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   27.22%    56.96MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   35.84%    56.8MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   35.84%    56.8MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   35.84%    56.8MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   35.84%    56.8MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   44.06%    57.46MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   44.06%    57.46MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   44.06%    57.46MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   44.06%    57.46MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   50.87%    57.54MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   50.87%    57.54MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   50.87%    57.54MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   50.87%    57.54MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   48.60%    57.1MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   48.60%    57.1MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   48.60%    57.1MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   48.60%    57.1MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   39.14%    57.26MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   39.14%    57.26MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   39.14%    57.26MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   39.14%    57.26MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   40.80%    57.29MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   40.80%    57.29MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   40.80%    57.29MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   40.80%    57.29MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   41.29%    57.39MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   41.29%    57.39MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   41.29%    57.39MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   41.29%    57.39MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   44.43%    57.84MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   44.43%    57.84MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   44.43%    57.84MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   44.43%    57.84MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   47.23%    58.18MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   47.23%    58.18MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   47.23%    58.18MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   47.23%    58.18MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   42.90%    57.87MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   42.90%    57.87MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   42.90%    57.87MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   42.90%    57.87MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   46.41%    58.19MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   46.41%    58.19MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   46.41%    58.19MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   46.41%    58.19MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   41.31%    57.75MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   41.31%    57.75MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   41.31%    57.75MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   41.31%    57.75MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   39.80%    58.38MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   39.80%    58.38MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   39.80%    58.38MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   39.80%    58.38MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   39.77%    57.66MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   39.77%    57.66MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   39.77%    57.66MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   39.77%    57.66MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   43.48%    57.73MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   43.48%    57.73MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   43.48%    57.73MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   43.48%    57.73MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   22.92%    57.74MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   22.92%    57.74MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   22.92%    57.74MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   22.92%    57.74MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   1.04%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   1.04%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   1.04%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   1.04%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.08%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.08%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.08%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.08%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB [K
+ [K
+[J[HNAME                    CPU %     MEM USAGE / LIMIT
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB
+[HNAME                    CPU %     MEM USAGE / LIMIT [K
+thesis-api-rest-api-1   0.00%     57.64MiB / 1GiB [K
+ [K
+[J

@@ -1,0 +1,37 @@
+Table users {
+  id integer [primary key]
+  name text
+  email text
+}
+
+Table posts {
+  id integer [primary key]
+  user_id integer [not null]
+  title text
+  content text
+  created_at timestamp [default: `now()`]
+}
+
+Table comments {
+  id integer [primary key]
+  post_id integer [not null]
+  user_id integer [not null]
+  body text
+  created_at timestamp [default: `now()`]
+}
+
+Table likes {
+  id integer [primary key]
+  user_id integer [not null]
+  post_id integer [not null]
+
+  Indexes {
+    (user_id, post_id) [unique]
+  }
+}
+
+Ref: posts.user_id > users.id
+Ref: comments.post_id > posts.id
+Ref: comments.user_id > users.id
+Ref: likes.user_id > users.id
+Ref: likes.post_id > posts.id

@@ -1,0 +1,68 @@
+version: '3.8'
+services:
+    postgres:
+        image: postgres:15
+        environment:
+            POSTGRES_USER: admin
+            POSTGRES_PASSWORD: admin
+            POSTGRES_DB: thesisdb
+        ports:
+            - "5433:5432"
+        volumes:
+            # db folder contains script to create data in database
+            - ./db:/docker-entrypoint-initdb.d/
+    
+    graphql-api:
+        build: ./graphql-api
+        ports:
+            - "4002:4002"
+        depends_on:
+            - postgres
+        environment:
+            DB_HOST: postgres
+        mem_limit: 1g
+        cpus: 4
+    
+    rest-api:
+        build: ./rest-api
+        ports:
+            - "4001:4001"
+        depends_on:
+            - postgres
+        environment:
+            DB_HOST: postgres
+        mem_limit: 1g
+        cpus: 4
+
+    influxdb:
+        image: influxdb:1.8
+        ports:
+            - "8086:8086"
+        environment:
+            INFLUXDB_DB: k6
+    
+    grafana:
+        image: grafana/grafana:latest
+        ports:
+            - "3000:3000"
+        depends_on:
+            - influxdb
+        volumes:
+            - grafana-storage:/var/lib/grafana
+        environment:
+            - GF_AUTH_ANONYMOUS_ENABLED=true
+            - GF_AUTH_ANONYMOUS_ORG_ROLE=admin
+        
+    k6:
+        image: grafana/k6:latest
+        depends_on:
+            - rest-api
+            - graphql-api
+        volumes:
+            - ./k6-tests:/k6-tests
+        environment:
+            K6_OUT: influxdb=http://influxdb:8086/k6
+
+volumes:
+    postgresdata:
+    grafana-storage:

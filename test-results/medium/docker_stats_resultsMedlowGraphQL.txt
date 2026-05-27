@@ -1,0 +1,346 @@
+[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   0.35%     99.02MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   0.35%     99.02MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   0.35%     99.02MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   0.35%     99.02MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   0.00%     99.02MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   0.00%     99.02MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   0.00%     99.02MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   0.00%     99.02MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   0.00%     99.02MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   0.00%     99.02MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   0.00%     99.02MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   0.00%     99.02MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   34.30%    100.2MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   34.30%    100.2MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   34.30%    100.2MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   34.30%    100.2MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   11.09%    99.38MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   11.09%    99.38MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   11.09%    99.38MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   11.09%    99.38MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   11.17%    100.1MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   11.17%    100.1MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   11.17%    100.1MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   11.17%    100.1MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   13.57%    100.4MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   13.57%    100.4MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   13.57%    100.4MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   13.57%    100.4MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   26.23%    100.6MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   26.23%    100.6MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   26.23%    100.6MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   26.23%    100.6MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   36.10%    31.27MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   36.10%    31.27MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   36.10%    31.27MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   36.10%    31.27MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   33.51%    31.89MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   33.51%    31.89MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   33.51%    31.89MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   33.51%    31.89MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.55%    33.86MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.55%    33.86MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.55%    33.86MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.55%    33.86MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.77%    34.75MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.77%    34.75MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.77%    34.75MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.77%    34.75MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   21.60%    37.54MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   21.60%    37.54MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   21.60%    37.54MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   21.60%    37.54MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   24.49%    38.29MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   24.49%    38.29MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   24.49%    38.29MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   24.49%    38.29MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   34.98%    40.48MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   34.98%    40.48MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   34.98%    40.48MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   34.98%    40.48MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   22.09%    41.42MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   22.09%    41.42MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   22.09%    41.42MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   22.09%    41.42MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   30.55%    42.61MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   30.55%    42.61MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   30.55%    42.61MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   30.55%    42.61MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.45%    44.59MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.45%    44.59MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.45%    44.59MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.45%    44.59MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   20.95%    48.26MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   20.95%    48.26MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   20.95%    48.26MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   20.95%    48.26MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   20.36%    48.84MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   20.36%    48.84MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   20.36%    48.84MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   20.36%    48.84MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   18.07%    48.15MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   18.07%    48.15MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   18.07%    48.15MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   18.07%    48.15MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   16.84%    47.95MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   16.84%    47.95MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   16.84%    47.95MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   16.84%    47.95MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   22.13%    48.23MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   22.13%    48.23MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   22.13%    48.23MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   22.13%    48.23MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   21.36%    48.68MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   21.36%    48.68MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   21.36%    48.68MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   21.36%    48.68MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   17.93%    50.45MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   17.93%    50.45MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   17.93%    50.45MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   17.93%    50.45MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   17.00%    49.1MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   17.00%    49.1MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   17.00%    49.1MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   17.00%    49.1MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.40%    51.88MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.40%    51.88MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.40%    51.88MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.40%    51.88MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   13.77%    56.54MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   13.77%    56.54MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   13.77%    56.54MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   13.77%    56.54MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   21.02%    56.76MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   21.02%    56.76MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   21.02%    56.76MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   21.02%    56.76MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   18.89%    61.29MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   18.89%    61.29MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   18.89%    61.29MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   18.89%    61.29MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   22.65%    63.16MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   22.65%    63.16MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   22.65%    63.16MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   22.65%    63.16MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.86%    62.92MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.86%    62.92MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   19.86%    62.92MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   19.86%    62.92MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   21.71%    62.7MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   21.71%    62.7MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   21.71%    62.7MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   21.71%    62.7MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   2.62%     61.25MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   2.62%     61.25MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   2.62%     61.25MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   2.62%     61.25MiB / 1GiB [K
+ [K
+[J[HNAME                       CPU %     MEM USAGE / LIMIT
+thesis-api-graphql-api-1   0.00%     61.25MiB / 1GiB
+[HNAME                       CPU %     MEM USAGE / LIMIT [K
+thesis-api-graphql-api-1   0.00%     61.25MiB / 1GiB [K
+ [K
+[J
